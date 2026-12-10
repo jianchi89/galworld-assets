@@ -1,0 +1,74 @@
+[
+ {
+  "work": "高考恋爱一百天",
+  "slug": "gaokao",
+  "file": "gaokao.webp",
+  "src": "01_高考恋爱一百天_bgm98330.jpg",
+  "from": "700x990",
+  "to": "700x990",
+  "kb": 108
+ },
+ {
+  "work": "狐姬",
+  "slug": "huji",
+  "file": "huji.webp",
+  "src": "02_狐姬_bgm229737.jpg",
+  "from": "374x448",
+  "to": "374x448",
+  "kb": 41
+ },
+ {
+  "work": "镜花水月",
+  "slug": "jinghuashuiyue",
+  "file": "jinghuashuiyue.webp",
+  "src": "03_镜花水月_bgm3333.jpg",
+  "from": "350x490",
+  "to": "350x490",
+  "kb": 27
+ },
+ {
+  "work": "泡沫冬景",
+  "slug": "paomodongjing",
+  "file": "paomodongjing.webp",
+  "src": "04_泡沫冬景_bgm259471.jpg",
+  "from": "600x900",
+  "to": "600x900",
+  "kb": 86
+ },
+ {
+  "work": "三色绘恋",
+  "slug": "sansehuilian",
+  "file": "sansehuilian.webp",
+  "src": "05_三色绘恋_vndbv21803.jpg",
+  "from": "600x900",
+  "to": "600x900",
+  "kb": 82
+ },
+ {
+  "work": "三色绘恋S",
+  "slug": "sansehuilian-s",
+  "file": "sansehuilian-s.webp",
+  "src": "06_三色绘恋S_bgm295185.jpg",
+  "from": "1000x1000",
+  "to": "1000x1000",
+  "kb": 99
+ },
+ {
+  "work": "雪之本境S",
+  "slug": "xuezhibenjing-s",
+  "file": "xuezhibenjing-s.webp",
+  "src": "07_雪之本境S_bgm379048.jpg",
+  "from": "600x900",
+  "to": "600x900",
+  "kb": 101
+ },
+ {
+  "work": "真恋寄语枫秋",
+  "slug": "zhenlianjiyu",
+  "file": "zhenlianjiyu.webp",
+  "src": "08_真恋寄语枫秋_vndbv16596.jpg",
+  "from": "600x900",
+  "to": "600x900",
+  "kb": 110
+ }
+]
