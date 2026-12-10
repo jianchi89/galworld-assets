@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "version": "v4",
- "generated": "2026-12-05T12:09:41Z",
- "files": 5086,
- "bytes": 142081478,
+ "generated": "2026-12-10T11:38:17Z",
+ "files": 5447,
+ "bytes": 150334482,
  "repo": "jianchi89/galworld-assets",
  "layout": "assets/<work>/<char>/<variant>.webp",
- "works": 60,
- "chars": 566
+ "works": 68,
+ "chars": 617
 }
