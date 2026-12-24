@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "version": "v4",
- "generated": "2026-12-11T07:56:03Z",
- "files": 5599,
- "bytes": 166527666,
+ "generated": "2026-12-24T15:19:59Z",
+ "files": 5639,
+ "bytes": 170330244,
  "repo": "jianchi89/galworld-assets",
  "layout": "assets/<work>/<char>/<variant>.webp",
  "works": 68,
