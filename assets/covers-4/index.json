@@ -1,0 +1,38 @@
+[
+ {
+  "work": "11eyes -Resona Forma-",
+  "short": "11eyesRF",
+  "slug": "11eyesrf",
+  "file": "11eyesrf.webp",
+  "vndb": 4429,
+  "size": "389x560",
+  "kb": 87
+ },
+ {
+  "work": "11eyes -CrossOver-（虚空镜界）",
+  "short": "11eyes虚空",
+  "slug": "11eyesxk",
+  "file": "11eyesxk.webp",
+  "vndb": 52881,
+  "size": "602x1000",
+  "kb": 111
+ },
+ {
+  "work": "缘之空",
+  "short": "缘之空",
+  "slug": "yosuganosora",
+  "file": "yosuganosora.webp",
+  "vndb": 1194,
+  "size": "411x560",
+  "kb": 58
+ },
+ {
+  "work": "悠之空",
+  "short": "悠之空",
+  "slug": "harukanasora",
+  "file": "harukanasora.webp",
+  "vndb": 1899,
+  "size": "809x560",
+  "kb": 108
+ }
+]
